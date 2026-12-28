@@ -1,0 +1,34 @@
+id,name,iso2,region_id
+aq,Antarctica,AQ,polar-regions
+ar,Argentina,AR,south-america
+au,Australia,AU,oceania
+br,Brazil,BR,south-america
+ca,Canada,CA,north-america
+cl,Chile,CL,south-america
+cn,China,CN,asia
+de,Germany,DE,europe
+ee,Estonia,EE,europe
+eg,Egypt,EG,africa
+fi,Finland,FI,europe
+fr,France,FR,europe
+gh,Ghana,GH,africa
+gl,Greenland,GL,polar-regions
+in,India,IN,asia
+kz,Kazakhstan,KZ,asia
+ma,Morocco,MA,africa
+mr,Mauritania,MR,africa
+mx,Mexico,MX,north-america
+na,Namibia,NA,africa
+ng,Nigeria,NG,africa
+no,Norway,NO,europe
+pe,Peru,PE,south-america
+pl,Poland,PL,europe
+ru,Russia,RU,asia
+sa,Saudi Arabia,SA,asia
+se,Sweden,SE,europe
+td,Chad,TD,africa
+tj,Tajikistan,TJ,asia
+tz,Tanzania,TZ,africa
+ua,Ukraine,UA,europe
+us,United States,US,north-america
+za,South Africa,ZA,africa
