@@ -1,0 +1,6 @@
+id,name,sort_order,description
+exposed-surface,Exposed Surface,1,Sites with clearly recognizable rims, central uplifts, ejecta blankets, or crater walls directly visible at ground level and from orbital imagery.
+lake-filled,Lake-Filled,2,Circular or annular water basins occupying excavated crater depressions, sealing shock-melted rock and laminated paleoclimate lake sediments beneath fresh or saline water.
+buried-subsurface,Buried/Subsurface,3,Structures hidden beneath glacial ice sheets, marine shelves, sedimentary cover, or desert sand, mapped primarily via seismic reflection, gravity anomalies, and deep core drilling.
+eroded-remnant,Eroded Remnant,4,Deeply weathered ancient structures stripped of surface rims where circular fault domes, shatter cones, pseudotachylite veins, and melt sheets mark the original crater floor.
+specimen-event,Specimen/Event,5,Cataloged atmospheric airburst events and recovered iron, stony, or pallasite meteorite masses preserved in museums, research vaults, or outdoor monument settings.

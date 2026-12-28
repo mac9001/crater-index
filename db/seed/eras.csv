@@ -1,0 +1,6 @@
+id,name,sort_order,description
+precambrian,Precambrian (>541 Ma),1,Ancient Archean and Proterozoic impact structures forged before complex animal life, surviving only inside stable continental shields as deeply eroded rings and shock-metamorphosed cores.
+paleozoic,Paleozoic (541-252 Ma),2,Impacts coinciding with marine diversification, forest colonization, and the Permian-Triassic boundary interval across ancient Gondwana and Laurentian bedrock.
+mesozoic,Mesozoic (252-66 Ma),3,Structures spanning the Age of Dinosaurs from the massive Late Triassic Manicouagan ring to the end-Cretaceous Chicxulub impact that terminated non-avian dinosaurs.
+cenozoic,Cenozoic (66 Ma-11.7 ka),4,Post-K-Pg impacts forming diamond-rich basins, coastal subsurface trenches, pristine volcanic-basalt and granite lakes, and classic late Pleistocene simple bowl craters.
+historical-modern,Historical/Modern,5,Holocene crater fields, witnessed bolide airbursts, and notable recovered meteorite falls or finds documented by human oral tradition, instruments, or field expeditions.

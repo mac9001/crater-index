@@ -1,0 +1,8 @@
+id,name,sort_order,description
+complex-crater,Complex Crater,1,Large hypervelocity craters typically above 2 to 4 km on Earth where gravitational collapse forms slumped terraced rims, flat breccia floors, and central uplifts or peak rings.
+simple-crater,Simple Crater,2,Bowl-shaped depressions usually under 2 to 4 km across with upturned rims, parabolic interior walls, and minimal post-impact structural modification.
+multi-ring-basin,Multi-Ring Basin,3,Rare colossal impact structures roughly 90 km or wider featuring concentric faulted outer rings surrounding a deeply excavated transient cavity and peak-ring core.
+airburst-event,Airburst Event,4,High-altitude atmospheric disruption where aerodynamic ram pressure shatters an incoming meteoroid before surface excavation, radiating intense shockwaves and thermal pulses.
+iron-meteorite,Iron Meteorite,5,Dense metallic iron-nickel core fragments from differentiated planetesimals, celebrated for extreme mass survival, thumbprinted regmaglypts, and etched Widmanstatten crystals.
+stony-pallasite-meteorite,Stony/Pallasite Meteorite,6,Primitive carbonaceous chondrites, crystalline olivine-metal pallasites, and achondrites blasted from the Moon, Vesta, or Mars—preserving solar system chemistry older than Earth.
+crater-field,Crater Field,7,Tightly clustered multi-crater strewnfields produced when a cohesive meteoroid fragments late in flight and strikes the surface as multiple hypervelocity sub-projectiles.
